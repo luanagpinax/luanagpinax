@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Luana Pina and I'm a Software Engineer from Brazil 🇧🇷 who ❤️ technology and design</p>
+<p align="left">My name is Luana Pina Pavanelli and I'm a Software Engineer from Brazil 🇧🇷 who ❤️ technology and design</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Frontend Software Engineer at Inter<br>📫 Reach me via: luanagpina.mkt@gmail.com</p>
+<p align="left">✨ Software Engineer at Inter<br>📫 Reach me via: luanagpina.mkt@gmail.com</p>
 
 ###
 
